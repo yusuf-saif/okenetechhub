@@ -12,26 +12,70 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
-    <meta property="og:title" content="Okene Tech Hub | Building the Future of Tech in Okene">
+  <meta property="og:title" content="Okene Tech Hub | Building the Future of Tech in Okene">
   <meta property="og:description" content="Okene Tech Hub is a modern technology community empowering young people with digital skills, mentorship, and real opportunities.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Okene Tech Hub | Building the Future of Tech in Okene">
   <meta name="twitter:description" content="Okene Tech Hub is a modern technology community empowering young people with digital skills, mentorship, and real opportunities.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://okenetechhub.org/">
+  <meta property="og:url" content="https://okenetechhub.org/">
+  <meta property="og:image" content="https://okenetechhub.org/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Okene Tech Hub logo">
+  <meta property="og:locale" content="en_NG">
+  <meta name="twitter:image" content="https://okenetechhub.org/assets/img/og-image.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/icon-180.png">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://okenetechhub.org/#org",
+        "name": "Okene Tech Hub",
+        "url": "https://okenetechhub.org/",
+        "logo": "https://okenetechhub.org/assets/img/icon-192.png",
+        "email": "hello@okenetechhub.org",
+        "slogan": "Learn. Build. Grow.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Okene",
+          "addressRegion": "Kogi State",
+          "addressCountry": "NG"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://okenetechhub.org/#website",
+        "url": "https://okenetechhub.org/",
+        "name": "Okene Tech Hub",
+        "publisher": { "@id": "https://okenetechhub.org/#org" },
+        "inLanguage": "en-NG"
+      }
+    ]
+  }
+  </script>
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="topbar">
     <div class="inner">
       <span>Okene, Kogi State, Nigeria</span>
-      <span>info@okenetechhub.org</span>
+      <span><a href="mailto:hello@okenetechhub.org">hello@okenetechhub.org</a></span>
       <span>Community-driven learning, mentorship, and innovation</span>
     </div>
   </div>
   <header class="header">
     <div class="inner">
       <a class="brand" href="index.html" aria-label="Okene Tech Hub home">
-        <span class="brand-mark" aria-hidden="true"></span>
+        <img class="brand-logo" src="assets/img/logo-mark-transparent.png" alt="" width="44" height="44">
         <span class="brand-text">Okene Tech Hub<small>Learn. Build. Grow.</small></span>
       </a>
       <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
@@ -53,10 +97,12 @@
 
   <main id="main">
     <section class="hero">
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="cursor-glow" aria-hidden="true"></div>
       <div class="container">
         <div class="reveal is-visible">
           <span class="eyebrow">A bold community for young innovators</span>
-          <h1>Building the Future of <span class="hero-rotator"><span class="hero-rotator-word" data-rotating-word aria-live="polite">Tech</span></span> in Okene.</h1>
+          <h1>Building the Future of <span class="hero-rotator"><span class="hero-rotator-word" data-rotating-word>Tech</span></span> in Okene.</h1>
           <p>Okene Tech Hub helps young people gain digital skills, build real projects, connect with mentors, and discover opportunities in technology through practical learning and strong community support.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="contact.html">Join the Community</a>
@@ -69,23 +115,34 @@
             <div class="stat"><strong>Community</strong><span>A place to belong and grow</span></div>
           </div>
         </div>
-        <div class="hero-art reveal is-visible" aria-hidden="true">
-          <span class="orb orb-a"></span>
-          <span class="orb orb-b"></span>
-          <div class="panel">
-            <div class="panel-lines">
-              <span></span><span></span><span></span><span></span><span></span>
+        <div class="hero-art reveal is-visible" aria-hidden="true" data-parallax-scene>
+          <div class="scene">
+            <div class="orbit orbit-a" data-depth="0.25"><span class="orbit-dot"></span></div>
+            <div class="orbit orbit-b" data-depth="0.35"><span class="orbit-dot"></span></div>
+            <div class="cube-wrap" data-depth="0.5">
+              <div class="cube">
+                <span class="face f-front">&lt;/&gt;</span>
+                <span class="face f-back">AI</span>
+                <span class="face f-right">UI</span>
+                <span class="face f-left">{ }</span>
+                <span class="face f-top"></span>
+                <span class="face f-bottom"></span>
+              </div>
             </div>
+            <div class="glow-sphere" data-depth="0.15"></div>
           </div>
-          <div class="float-card one">
-            <strong>Web & Product Skills</strong>
+          <div class="float-card glass one" data-depth="0.9">
+            <span class="fc-icon">⌘</span>
+            <strong>Web &amp; Product Skills</strong>
             <small>Practical training for coding, design, and digital growth.</small>
           </div>
-          <div class="float-card two">
+          <div class="float-card glass two" data-depth="1.2">
+            <span class="fc-icon">◎</span>
             <strong>Community Workshops</strong>
             <small>Inclusive sessions built for beginners and rising talent.</small>
           </div>
-          <div class="float-card three">
+          <div class="float-card glass three" data-depth="0.7">
+            <span class="fc-icon">↗</span>
             <strong>Mentorship Pathways</strong>
             <small>Support that helps ideas become real opportunities.</small>
           </div>
@@ -112,7 +169,7 @@
           <ul class="checklist">
             <li>Clear learning tracks with practical outcomes</li>
             <li>Events and collaborations that keep the community alive</li>
-            <li>Strong visual identity designed to inspire confidence</li>
+            <li>A welcoming space for students, creators, and first-time learners</li>
           </ul>
         </article>
       </div>
@@ -128,22 +185,22 @@
           <p>Everything is designed to help members move from curiosity to confidence with visible progress and meaningful support.</p>
         </div>
         <div class="grid feature-grid">
-          <article class="card reveal lift">
+          <article class="card reveal lift" data-tilt>
             <span class="card-badge">Tech Training</span>
             <h3>Learn modern digital skills</h3>
             <p>Members gain hands-on experience in web development, design, digital tools, and emerging technologies.</p>
           </article>
-          <article class="card reveal lift">
+          <article class="card reveal lift" data-tilt>
             <span class="card-badge">Workshops</span>
             <h3>Build through live sessions</h3>
             <p>Community workshops and bootcamps keep learning active, structured, and practical.</p>
           </article>
-          <article class="card reveal lift">
+          <article class="card reveal lift" data-tilt>
             <span class="card-badge">Mentorship</span>
             <h3>Grow with guidance</h3>
             <p>Members get access to direction, feedback, and encouragement from more experienced builders.</p>
           </article>
-          <article class="card reveal lift">
+          <article class="card reveal lift" data-tilt>
             <div>
               <span class="card-badge">Innovation Culture</span>
               <h3>A hub designed to spark ambition</h3>
@@ -167,18 +224,18 @@
             <span class="kicker">Member stories</span>
             <h2>Built for people who are ready to start.</h2>
           </div>
-          <p>The strongest communities feel personal. These stories give the brand warmth, credibility, and purpose.</p>
+          <p>The strongest communities feel personal. Hear from the people learning, building, and growing with the hub.</p>
         </div>
         <div class="testimonials">
-          <article class="quote reveal lift">
+          <article class="quote reveal lift" data-tilt>
             <blockquote>“Joining Okene Tech Hub made tech feel possible. The environment is welcoming, practical, and motivating.”</blockquote>
             <footer><strong>Community Member</strong><span>Early-stage learner</span></footer>
           </article>
-          <article class="quote reveal lift">
+          <article class="quote reveal lift" data-tilt>
             <blockquote>“What stands out is the energy. You do not just attend sessions — you feel like you belong to something growing.”</blockquote>
             <footer><strong>Workshop Participant</strong><span>Aspiring builder</span></footer>
           </article>
-          <article class="quote reveal lift">
+          <article class="quote reveal lift" data-tilt>
             <blockquote>“The hub creates confidence. It gives young people a visible path from interest to action.”</blockquote>
             <footer><strong>Mentor Voice</strong><span>Community supporter</span></footer>
           </article>
@@ -193,7 +250,7 @@
             <span class="kicker">Partners</span>
             <h2>Powered by collaboration and shared vision.</h2>
           </div>
-          <p>This section is ready for real partner logos later. For now it creates a polished, launch-ready placeholder system.</p>
+          <p>We work with schools, mentors, and organisations who share our vision for youth-led tech growth in Kogi State.</p>
         </div>
         <div class="logo-row">
           <div class="logo-tile reveal lift">Campus Partner</div>
@@ -210,13 +267,12 @@
         <article class="cta reveal">
           <div class="inner">
             <div>
-              <span class="kicker" style="color:#d6def5;">Join the movement</span>
+              <span class="kicker kicker-light">Join the movement</span>
               <h2>Start where you are. Grow with us.</h2>
               <p>Whether you are just beginning or already building, Okene Tech Hub is a place to learn, connect, and shape new possibilities through technology.</p>
             </div>
             <div class="cta-actions">
               <a class="btn btn-primary" href="contact.html">Become a Member</a>
-              <!-- <a class="btn btn-ghost" href="about.html">Learn Our Story</a> -->
             </div>
           </div>
         </article>
@@ -258,11 +314,15 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 Okene Tech Hub. All rights reserved.</span>
-        <!-- <span>Built with accessibility, motion preferences, and responsive performance in mind.</span> -->
       </div>
     </div>
   </footer>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
+  <script src="assets/js/home.js" defer></script>
 </body>
 </html>

@@ -16,7 +16,10 @@
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const reveals = document.querySelectorAll('.reveal');
-  if (!reducedMotion && 'IntersectionObserver' in window) {
+  const gsapMotion = !reducedMotion && window.gsap && window.ScrollTrigger;
+  if (gsapMotion) {
+    // motion.js animates .reveal elements with GSAP
+  } else if (!reducedMotion && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
