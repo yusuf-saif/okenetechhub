@@ -1,4 +1,4 @@
-// Home page interactions: hero parallax, cursor glow, 3D card tilt.
+// Home page interactions: hero parallax and cursor glow.
 (() => {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = window.matchMedia('(pointer: fine)').matches;
@@ -38,18 +38,5 @@
     });
   }
 
-  // Cards: 3D tilt with pointer-following shine
-  const MAX = 8;
-  document.querySelectorAll('[data-tilt]').forEach(card => {
-    card.addEventListener('pointermove', (e) => {
-      const r = card.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width;
-      const y = (e.clientY - r.top) / r.height;
-      card.style.transform =
-        `perspective(900px) rotateX(${(0.5 - y) * MAX}deg) rotateY(${(x - 0.5) * MAX}deg) translateY(-4px)`;
-      card.style.setProperty('--mx', `${x * 100}%`);
-      card.style.setProperty('--my', `${y * 100}%`);
-    });
-    card.addEventListener('pointerleave', () => { card.style.transform = ''; });
-  });
+  // Card tilt is handled site-wide in motion.js
 })();

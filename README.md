@@ -15,6 +15,7 @@ This package contains a complete multi-page frontend website for Okene Tech Hub.
 - HTML5
 - CSS3
 - Vanilla JavaScript
+- GSAP 3.12.5 + ScrollTrigger (cdnjs) and Lenis 1.1.13 (jsDelivr) for scroll animation and smooth scrolling, loaded in `assets/js/motion.js`. If they fail to load, or the visitor prefers reduced motion, `main.js` falls back to simple fade-in reveals.
 - Google Fonts (Poppins + Inter)
 
 ## Accessibility notes
